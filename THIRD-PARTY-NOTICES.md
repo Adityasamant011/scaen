@@ -1,14 +1,14 @@
 # Third-party notices
 
-The source code Sclip inherits from WeftCut is licensed under the [MIT License](LICENSE-WEFTCUT-MIT.txt) (Copyright (c) 2026 UncleChair); Sclip's own additions are the owner's.
+The source code Scaen inherits from WeftCut is licensed under the [MIT License](LICENSE-WEFTCUT-MIT.txt) (Copyright (c) 2026 UncleChair); Scaen's own additions are the owner's.
 Packaged distributions (installers) additionally bundle the third-party
 components below, each under its own license. None of them changes the license
-of that code — the FFmpeg programs run as separate programs, so
-their GPL does not extend to Sclip.
+of that code — see [docs/licensing.md](docs/licensing.md) for how the
+boundaries work.
 
 ## FFmpeg — LGPL shared libraries (in-process decode)
 
-The `@weftcut/native-decode` addon dynamically links FFmpeg shared libraries
+The `@scaen/native-decode` addon dynamically links FFmpeg shared libraries
 (`libavcodec`, `libavformat`, `libavutil`, `libswscale`, `libswresample`,
 `libavfilter`, `libavdevice`) built **without** `--enable-gpl` or
 `--enable-nonfree`. These libraries are licensed under the
@@ -21,14 +21,16 @@ The `@weftcut/native-decode` addon dynamically links FFmpeg shared libraries
   <https://git.ffmpeg.org/ffmpeg.git> (the manifest identifies the exact
   version). Windows/Linux binaries come from
   [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds) (`-lgpl-shared`
-  assets); macOS libraries are built from the pinned FFmpeg release tarball.
+  assets); macOS libraries are built from the pinned FFmpeg release tarball,
+  unmodified: `ffmpeg-8.1.4.tar.xz`, also published beside Scaen at
+  <https://github.com/Adityasamant011/scaen/releases/tag/ffmpeg-8.1.2-source>.
 - LGPL §6: the libraries are shipped as separate, user-replaceable files
   (DLLs / `.so` / `.dylib`) resolved by the dynamic linker — you may replace
   them with your own compatible FFmpeg build.
 
 ## FFmpeg — GPL command-line binaries (encode/transcode sidecar)
 
-Sclip bundles stock `ffmpeg` and `ffprobe` command-line binaries and runs
+Scaen bundles stock `ffmpeg` and `ffprobe` command-line binaries and runs
 them strictly as **separate subprocesses** (proxy transcodes, audio conform,
 export encode/mux). These builds enable GPL components (x264, x265, …) and are
 licensed under the **GNU General Public License version 3**.
@@ -61,7 +63,7 @@ at the application root (`LICENSE.electron.txt`, `LICENSES.chromium.html`).
 The built-in "lower-third" Motif bundles the Inter typeface
 (© The Inter Project Authors, <https://github.com/rsms/inter>) under the
 **SIL Open Font License 1.1** — see
-the lower-third Motif's `assets/LICENSE` file inside the app.
+`apps/desktop/src/shared/motifs/builtin/lower-third/assets/LICENSE`.
 
 ## Bundled editor fonts
 
@@ -70,7 +72,7 @@ Each font's upstream license and copyright notices ship under `Resources/license
 Permanent Marker uses Apache 2.0. The other creative fonts use SIL Open Font License 1.1.
 The packaged checksums cover the matching files under `apps/desktop/assets/fonts/creative`.
 Sixteen further creative fonts (Orbitron, Russo One, Space Grotesk, Cormorant Garamond, Outfit, Archivo Black, Syne, Righteous, Bungee, Kalam, Share Tech Mono, Fraunces, DM Sans, Exo 2, Pacifico and VT323) are also unmodified Google Fonts files, from [revision 06bfe0d](https://github.com/google/fonts/tree/06bfe0d62a98375cb09c942fa18e68bd32cff057), all under the SIL Open Font License 1.1 with each family's `OFL.txt` shipped alongside.
-The default Liberation Sans and Noto Sans SC also ship with their SIL Open Font License notices. System font stacks resolve from the machine running Sclip.
+The default Liberation Sans and Noto Sans SC also ship with their SIL Open Font License notices. System font stacks resolve from the machine running Scaen.
 
 ## npm and Rust dependencies
 
