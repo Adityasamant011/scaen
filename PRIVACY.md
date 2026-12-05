@@ -1,6 +1,6 @@
 # Scaen Privacy Policy
 
-Last updated: 4 December 2026
+Last updated: 5 December 2026
 
 ## The short version
 
@@ -62,12 +62,13 @@ Turning a switch off stops further sending; to remove what was already sent, or 
 When an export contains a voice or footage that an AI model made inside Scaen, the file carries a machine-readable label saying so (the
 IPTC "digital source type"). It names no person. Platforms may show their own AI label when they see it.
 
-## If you email us, or visit scaen.app
+## If you sign up, email us, or visit scaen.app
 
 | What | Why, and on what basis | How long |
 |---|---|---|
+| **Beta sign-up** on scaen.app: your email address and what you choose to write about what you make, your agent and your Mac | To decide whom to invite and to send you an invite, at your request. It is stored on the licence server and emailed to us | Until you ask us to delete it, and no more than 12 months after you sign up |
 | **Email** to hello@scaen.app: your address and what you write, including what you tell us when you ask for a beta invite | To reply, send invitations and fix what you report. Our basis is your request and our legitimate interest in answering you | Until the matter is done and no more than 24 months after your last message, or sooner if you ask |
-| **Visits to scaen.app**: the website is served by Cloudflare, which processes your IP address and request details to deliver and protect it. The site sets no cookies and has no analytics, trackers or forms | Our legitimate interest in running a safe website | As Cloudflare's own policy says; we keep no copy |
+| **Visits to scaen.app**: the website is served by Cloudflare, which processes your IP address and request details to deliver and protect it. The site sets no cookies and has no analytics or trackers | Our legitimate interest in running a safe website | As Cloudflare's own policy says; we keep no copy |
 | **Downloads and bug reports** on GitHub | GitHub serves the files and hosts the public issue tracker under its own policy | Issues stay public until removed |
 
 Our email is delivered through Cloudflare's email routing to our mail provider. Cloudflare (which also hosts the licence server), GitHub and the mail provider may process data
